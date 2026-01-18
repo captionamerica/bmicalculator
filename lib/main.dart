@@ -66,10 +66,12 @@ class _MyHomePageState extends State<MyHomePage> {
                   height: 150,
                   width: 150,
                   child: ElevatedButton(
-                    onPressed: () {Navigator.push(
+                    onPressed: () {
+                      Navigator.push(
                       context,
                       MaterialPageRoute(builder: (context) => Agescreen()),
-                    );},
+                     );
+                      },
                     style: ElevatedButton.styleFrom(
                       backgroundColor: Color(0xFF1f323a),
                       shape: CircleBorder(),
